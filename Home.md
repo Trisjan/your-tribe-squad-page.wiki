@@ -1,4 +1,8 @@
 Welcome to the your-tribe-squad-page wiki!
 
 Dev-lifecycle in onze wiki
-
+* [👁 Analyse](https://github.com/Trisjan/your-tribe-squad-page/wiki/%F0%9F%91%81-Analyse)
+* [📝 Ontwerpen](https://github.com/Trisjan/your-tribe-squad-page/wiki/%F0%9F%93%9D-Ontwerpen)
+* [🛠 Bouwen](https://github.com/Trisjan/your-tribe-squad-page/wiki/%F0%9F%9B%A0-Bouwen)
+* [💻 Testen](https://github.com/Trisjan/your-tribe-squad-page/wiki/%F0%9F%92%BB-Testen)
+* [📲 Integreren](https://github.com/Trisjan/your-tribe-squad-page/wiki/%F0%9F%93%B2-Integreren)
