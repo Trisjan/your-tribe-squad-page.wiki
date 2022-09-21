@@ -1,1 +1,1 @@
-Analyse fase van de dev-lifecycle
+Tijdens de analysefase hebben wij als team allerlei ideeën op tafel gezet. Uiteindelijk kwamen we op het idee om voor iedereen een polaroid te maken die jou doorlinkt naar zijn/haar visitekaartje. Verder in het proces kwamen we op het idee om ook eigen pages aan te maken voor elk team en een front page waar je een keuze kan maken welk team je wilt bekijken.
