@@ -1,1 +1,1 @@
-Integreer fase van de dev-lifecycle
+Bij het integreren merkten we wel dat er hier en daar wat niveau verschil was qua kennis en ervaring met HTML en CSS. We hebben mensen die geen ervaring hebben, maar ook een aantal die er al wel eens mee hebben gewerkt.
