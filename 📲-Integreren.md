@@ -1,1 +1,2 @@
-Bij het integreren merkten we wel dat er hier en daar wat niveau verschil was qua kennis en ervaring met HTML en CSS. We hebben mensen die geen ervaring hebben, maar ook een aantal die er al wel eens mee hebben gewerkt.
+Bij het integreren merkten we wel dat er hier en daar wat niveau verschil was qua kennis en ervaring met HTML en CSS. We hebben mensen die geen ervaring hebben, maar ook een aantal die er al wel eens mee hebben gewerkt. Een deel van de HTML en CSS codes die we gebruikten wisten we al. Maar we hebben ook veel opgezocht op internet.
+Voor de verschillende pagina's van de groepjes hebben we een andere html gebruikt.
