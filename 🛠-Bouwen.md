@@ -1,1 +1,2 @@
-Bouwen fase van de dev-lifecycle
+Na het ontwerpen zijn we gaan bouwen aan onze squad-page. 
+We hebben geprobeerd om de taken een beetje te verdelen. Een iemand zorgt ervoor dat je van de ene pagina naar de ander kan, een ander persoon zorgt er weer voor dat de polaroid foto's transparant zijn. Op deze manier hebben we allemaal iets bijgedragen aan het maken van de website. Ook konden we op deze manier van elkaar leren welke codes er gebruikt worden.
