@@ -1,1 +1,1 @@
-Test fase van de dev-lifecycle
+In de testfase hebben wij de code lokaal geopend in onze browser en zijn we er door heen gegaan op responsiveness en voor bugs.
